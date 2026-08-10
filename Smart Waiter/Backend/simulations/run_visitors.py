@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 
 
 # Number of simulated visitors.
-NUMBER_OF_VISITORS = 20
+NUMBER_OF_VISITORS = 50
 
 # Address of the React frontend.
 APP_URL = "http://localhost:5173"
