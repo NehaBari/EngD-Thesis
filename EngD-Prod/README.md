@@ -9,8 +9,8 @@ Source-preserving first-pass split. Stages share Python variables; the combined 
 4. Original notebook outputs and workspace user identifier are excluded. This is a structural split, not a fully validated or production-grade rewrite. No Spark/Databricks execution was performed.
 
 ## Source map
-| Notebook | Responsibility | Original code |
-|---|---|---|
+| Notebook | Responsibility 
+|---|---|
 | 00_environment_and_config | Imports, dependency checks and shared configuration. 
 | 01_workspace_setup | Create and inspect schemas and volume. Writes require approval. 
 | 02_ingestion | Verify uploaded CSV, read it, persist unchanged imported sessions as a Delta table. 
